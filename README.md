@@ -1,0 +1,2 @@
+# -crafty
+vamos jogar
